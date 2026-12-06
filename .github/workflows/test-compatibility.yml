@@ -93,7 +93,8 @@ jobs:
       - name: Run Paper server and load plugin
         id: run-server
         run: |
-          cp build/libs/*.jar server/plugins/
+          # 只装 shadow 产物（*-all.jar）：build 同时产出瘦 jar，两个都装会被 Bukkit 判 Ambiguous plugin name，且瘦 jar 缺 shade 的 InfinityLib
+          cp build/libs/*-all.jar server/plugins/
 
           VER="${{ matrix.version }}"
 
