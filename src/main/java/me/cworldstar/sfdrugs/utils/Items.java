@@ -515,7 +515,9 @@ public class Items {
                 "SFDRUGS_NANITE_SYNTHESIZER", SlimefunUtils.getCustomHead("eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzgyZDU4ZTg5M2JmOWI4MjQzMzYyNmQwZTQ4MGU5Mzc1YjU4ZjNjMmRkZWY0NTBmNjE3YjYwZGJmNTA2Y2JiOSJ9fX0="), "&6&lNanite Synthesizer", "", "&6=> Place this anywhere 5,000 blocks away from spawn.", "&6=> RATE: 1 NANITE/15 MINUTE"
 
         ), RecipeType.ENHANCED_CRAFTING_TABLE, new ItemStack[]{
-
+                new CustomItemStack(SlimefunItems.REINFORCED_ALLOY_INGOT, 8), new CustomItemStack(SlimefunItems.CARBONADO, 2), new CustomItemStack(SlimefunItems.REINFORCED_ALLOY_INGOT, 8),
+                new CustomItemStack(SlimefunItems.ELECTRO_MAGNET, 2), new ItemStack(Material.BLAST_FURNACE), new CustomItemStack(SlimefunItems.ELECTRO_MAGNET, 2),
+                new CustomItemStack(SlimefunItems.REINFORCED_ALLOY_INGOT, 8), new CustomItemStack(SlimefunItems.ELECTRIC_MOTOR, 2), new CustomItemStack(SlimefunItems.REINFORCED_ALLOY_INGOT, 8)
         });
         Synth.energyPerTick(100);
         Synth.register(this.plugin);
@@ -524,7 +526,7 @@ public class Items {
                 new ItemStack(Material.SHEARS), new CustomItemStack(SlimefunItems.BATTERY)
         }).register(this.plugin);
 
-        new SlimefunItem(this.group, Items.NANOFIBER_ALLOY, RecipeType.HEATED_PRESSURE_CHAMBER, new ItemStack[]{
+        new SlimefunItem(this.group, Items.NANOFIBER_ALLOY, RecipeType.SMELTERY, new ItemStack[]{
                 new CustomItemStack(SlimefunItems.PLUTONIUM, 6), new CustomItemStack(SlimefunItems.BLISTERING_INGOT_3, 2), new CustomItemStack(SlimefunItems.REINFORCED_ALLOY_INGOT, 16), new CustomItemStack(Items.HEMP, 32), new CustomItemStack(Items.NANITES, 2)
         }).register(this.plugin);
 
