@@ -1,0 +1,17 @@
+[versions]
+spigotApi = "1.17.1-R0.1-SNAPSHOT"
+slimefun4 = "2025.1"
+faweBom = "1.34"
+infinityLib = "1.3.10"
+shadow = "9.0.0"
+
+[libraries]
+spigot-api = { module = "org.spigotmc:spigot-api", version.ref = "spigotApi" }
+slimefun4 = { module = "com.github.SlimefunGuguProject:Slimefun4", version.ref = "slimefun4" }
+fawe-bom = { module = "com.intellectualsites.bom:bom-newest", version.ref = "faweBom" }
+fawe-bukkit = { module = "com.fastasyncworldedit:FastAsyncWorldEdit-Bukkit" }
+fawe-core = { module = "com.fastasyncworldedit:FastAsyncWorldEdit-Core" }
+infinity-lib = { module = "io.github.mooy1:InfinityLib", version.ref = "infinityLib" }
+
+[plugins]
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
